@@ -2,7 +2,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # ১. The Jana 9/5 Fractal Model-এর প্যারামিটার
-delta_0 = 0.647291   # প্রয়োজনে আপনার পেপারের মান বসাতে পারেন
+delta_0 = 0.1474   # প্রয়োজনে আপনার পেপারের মান বসাতে পারেন
 r_c = 3.0            # kpc
 alpha = 1.076
 
